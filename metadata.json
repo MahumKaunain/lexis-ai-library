@@ -1,0 +1,6 @@
+{
+  "name": "Lexis",
+  "description": "Minimalist AI-powered personal reading platform for book discovery, active reflection, summaries, and tone-guided review drafting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
